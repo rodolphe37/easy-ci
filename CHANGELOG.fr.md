@@ -6,6 +6,12 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ## [Unreleased]
 
+## [0.6.7] - 2026-12-01
+
+### Modifié
+
+- Dépendances de l'interface mises à jour, dont les nouvelles versions majeures d'i18next (27) et de react-i18next (18), ainsi que TanStack Query, CodeMirror, React Router, Lucide, Vite…
+
 ## [0.6.6] - 2026-11-10
 
 ### Modifié
@@ -158,7 +164,8 @@ Première version publique.
 - Documentation intégrée, thèmes clair et sombre, fenêtre native avec icônes de l'application pour macOS, Windows et Linux.
 - CI/CD du projet : lint et tests sous Linux, macOS et Windows, applications PyInstaller autonomes pour macOS (Apple Silicon et Intel), Windows et Linux, GitHub Releases automatisées avec empreintes SHA-256.
 
-[Unreleased]: https://github.com/rodolphe37/easy-ci/compare/v0.6.6...HEAD
+[Unreleased]: https://github.com/rodolphe37/easy-ci/compare/v0.6.7...HEAD
+[0.6.7]: https://github.com/rodolphe37/easy-ci/compare/v0.6.6...v0.6.7
 [0.6.6]: https://github.com/rodolphe37/easy-ci/compare/v0.6.5...v0.6.6
 [0.6.5]: https://github.com/rodolphe37/easy-ci/compare/v0.6.4...v0.6.5
 [0.6.4]: https://github.com/rodolphe37/easy-ci/compare/v0.6.3...v0.6.4
